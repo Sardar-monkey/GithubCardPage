@@ -4,11 +4,9 @@
 
 ## Скриншот
 
-![Скриншот приложения](ссылка_на_скриншот)
+<img width="681" height="227" alt="изображение" src="https://github.com/user-attachments/assets/402072c4-c0cd-4030-bef1-3553712f56e0" />
 
-![alt text](image.png)
-
-![alt text](image-1.png)
+<img width="853" height="886" alt="изображение" src="https://github.com/user-attachments/assets/ec116ce7-bb23-4771-96f7-a8074cbbe0d4" />
 
 ## Стек
 
