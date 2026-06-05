@@ -27,7 +27,7 @@ cd github-profile-card
 
 ## Деплой
 
-https://ВАШ_ЮЗЕРНЕЙМ.github.io/github-profile-card/
+https://sardar-monkey.github.io/GithubCardPage/
 
 ## Что работает
 
